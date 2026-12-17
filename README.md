@@ -43,3 +43,7 @@ Official searches (DBPR license search and Sunbiz) open in a new tab. They do no
 - `styles.css` — layout, including print
 - `rules.js` — the Florida figures and tests
 - `app.js` — the form, the wording, and print
+
+## License
+
+MIT. See [LICENSE](LICENSE).
